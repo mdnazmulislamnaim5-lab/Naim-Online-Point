@@ -1,0 +1,6 @@
+{
+  "name": "নাঈম অনলাইন পয়েন্ট",
+  "description": "সকল ধরনের অনলাইন আবেদনের বিশ্বস্ত প্রতিষ্ঠান — চাকরির আবেদন, বিশ্ববিদ্যালয় ভর্তি, ই-পাসপোর্ট, এনআইডি, জন্ম নিবন্ধন ও বিআরটিএ ডিজিটাল সেবা।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
